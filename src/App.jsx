@@ -562,7 +562,7 @@ export default function App() {
               height: '24px'
             }}
           />
-          <span>AG Portfolio</span>
+          <span>KyberKoder</span>
         </a>
       </div>
     </div>
